@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio showcasing my skills, projects, education and contact information.">
+
+    <meta name="keywords" content="Portfolio, Web Developer, HTML, CSS, JavaScript, Projects">
+
+    <meta name="author" content="Your Name">
+
+    <meta name="robots" content="index, follow">
+
+    <title>My Portfolio | Web Developer</title>
+
+    <link rel="canonical" href="https://example.com/">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        header, nav, main, section, footer {
+            padding: 15px;
+        }
+
+        header, footer {
+            background: #222;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background: #eee;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 10px;
+            color: #0645ad;
+        }
+
+        a:focus, input:focus, textarea:focus,
+        button:focus {
+            outline: 3px solid #005fcc;
+            outline-offset: 3px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            max-width: 500px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
+            background: white;
+            padding: 10px;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- Header -->
+    <header role="banner">
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+
+        <section id="home" aria-labelledby="home-heading">
+            <h2 id="home-heading">Home</h2>
+            <p>Hello! Welcome to my portfolio website.</p>
+        </section>
+
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>
+                I am a passionate web developer interested
+                in creating accessible and responsive websites.
+            </p>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">My Projects</h2>
+
+            <article>
+                <h3>Portfolio Website</h3>
+                <p>A personal website built using HTML and CSS.</p>
+            </article>
+
+            <article>
+                <h3>Web Application</h3>
+                <p>A simple web application project.</p>
+            </article>
+        </section>
+
+        <!-- Accessible Contact Form -->
+        <section id="contact" aria-labelledby="contact-heading">
+
+            <h2 id="contact-heading">Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="message">Your Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
